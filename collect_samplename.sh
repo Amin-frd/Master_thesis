@@ -6,9 +6,9 @@
 #
 #
 #
-outfile="/cfs/klemming/projects/supr/sllstore2017093/bees/amin/generode/additional/samplelist.txt"
+outfile="/path/to/the/files/samplelist.txt"
 
-for i in $(find /cfs/klemming/projects/supr/sllstore2017093/bees/amin/generode/results/historical/mapping/Bombus_pascuorum-GCA_905332965.1-unmasked.concat.mito.concat.hs37d5/AF*.merged.rmdup.merged.realn.bam); do
+for i in $(find /path/to/the/files/AF*.merged.rmdup.merged.realn.bam); do
 	sample=$(basename $i | cut -f1 -d.)
 
 	echo "Processing $sample..."
