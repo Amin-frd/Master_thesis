@@ -3,8 +3,8 @@ library(ggplot2)
 library(dplyr)
 library(stringr)
 # Read three CSV files
-df1 <- read.csv("F:/Bumblebee/Dardel/coverage_stats/AF_mito_vs_nuclear_coverage_modernhist.csv", stringsAsFactors = FALSE)
-df2 <- read.csv("F:/Bumblebee/Dardel/Meta_data_241210.csv", stringsAsFactors = FALSE)
+df1 <- read.csv("/path/to/files/AF_mito_vs_nuclear_coverage_modernhist.csv", stringsAsFactors = FALSE)
+df2 <- read.csv("/path/to/files/Meta_data_241210.csv", stringsAsFactors = FALSE)
 
 
 # Merge all three files by "LabID"
@@ -44,4 +44,4 @@ ggplot(merged_data, aes(x =Sampling_Year , y = depth_mito)) +
 theme_classic() +
   theme(legend.position = "none")
 # Save the plot (optional)
-ggsave("F:/Bumblebee/Plotts_thesis/Depth_year_hist&mod_zoomed.png", width = 16, height = 9)
+ggsave("/path/to/files/Depth_year_hist&mod_zoomed.png", width = 16, height = 9)
