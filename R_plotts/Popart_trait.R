@@ -4,8 +4,8 @@ library(readr)
 library(tidyr)
 
 # === INPUT FILES ===
-metadata_path <- "F:/Bumblebee/Dardel/Meta_data_241210.csv"
-chosen_samples_path <- "F:/Bumblebee/Dardel/FASTA/mito_minrl28_mindepth3_final/filtered5/Samplelist_mindepth3_filtered5_final.csv"
+metadata_path <- "/path/to/files/Meta_data_241210.csv"
+chosen_samples_path <- "/path/to/files/Samplelist_mindepth3_filtered5_final.csv"
 
 # === COLUMN NAMES ===
 sample_col <- "LabID"       # Sample ID column in both files
@@ -69,5 +69,5 @@ trait_output <- bind_rows(header_df, trait_matrix_chr)
 
 
 # === EXPORT TO CSV ===
-write_csv(trait_output, "F:/Bumblebee/Dardel/FASTA/mito_minrl28_mindepth3_final/filtered5/popart_traits_regions.csv", col_names = FALSE)
+write_csv(trait_output, "/path/to/files/popart_traits_regions.csv", col_names = FALSE)
 
