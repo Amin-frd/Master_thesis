@@ -14,12 +14,12 @@
 
 
 #Define the out directory
-OUTPUT='/cfs/klemming/projects/supr/sllstore2017093/bees/amin/generode/outputs/mito_minrl28_Mindepth5/Bpascuorum_mito_minrl28_fasta2_mindepth5.mq25.bq30.fa'
+OUTPUT='/path/to/the/file/All_FASTA_in_one.fa'
 
 #The basename includes the name of the sample and the information about the quality
 #
 #
-for i in $(find /cfs/klemming/projects/supr/sllstore2017093/bees/amin/generode/outputs/mito_minrl28_Mindepth5/fastaz/*.fa.gz) ; do
+for i in $(find /path/to/the/files/fastaz/*.fa.gz) ; do
        sample=$i
        name=$(basename $i | cut -f1 -d ".")
     echo "Processing $name..."
