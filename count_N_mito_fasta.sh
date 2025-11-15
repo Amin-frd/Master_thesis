@@ -8,11 +8,11 @@
 #
 #
 
-	   outfile="/cfs/klemming/projects/supr/sllstore2017093/bees/amin/generode/outputs/mito_fasta_counts.csv"
+	   outfile="/path/to/the/files/mito_fasta_counts.csv"
    # Write the header to the output file
  echo "LabID,Total_reads,N_sites" > "$outfile"
 
-for i in $(find /cfs/klemming/projects/supr/sllstore2017093/bees/amin/generode/AF_mito/fastaz/*.fa.gz); do
+for i in $(find /path/to/the/files/fastaz/*.fa.gz); do
         sample=$(basename $i | cut -f1 -d.)
 
     echo "Processing $sample..."
