@@ -3,8 +3,8 @@ library(ggplot2)
 library(dplyr)
 
 # Read three CSV files
-data <- read.csv("F:/Bumblebee/Dardel/coverage_stats/AF_mito_vs_nuclear_coverage_modernhist.csv")
-metadata <- read.csv("F:/Bumblebee/Dardel/Meta_data_241210.csv")
+data <- read.csv("/path/to/files/AF_mito_vs_nuclear_coverage_modernhist.csv")
+metadata <- read.csv("/path/to/files/Meta_data_241210.csv")
 merged_data = merge(data,metadata)
 
 merged_data <- merged_data %>% filter(Group.hist.mod. != "" & !is.na(Group.hist.mod.) & Group.hist.mod. == "Historical")
@@ -44,4 +44,4 @@ ggplot(merged_data, aes(x = depth_mito, y = depth_nuc)) +
   theme_classic() +
   theme(legend.position = "none")
 # Save the plot (optional)
-ggsave("F:/Bumblebee/Plotts_thesis/nucleus_to_mito_hist.png", width = 16, height = 9)
+ggsave("/path/to/files/nucleus_to_mito_hist.png", width = 16, height = 9)
