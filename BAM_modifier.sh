@@ -10,17 +10,17 @@
 
 
 #This script excludes the human regions from the BAM files
-# written by Amin Farhadi and Lars Littman March 2025
+# written by Amin Farhadi supervised by Lars Littman. March 2025
 
 module load bioinfo-tools
 module load samtools/1.20
 
 #Provide the path to a text file containing the names of contigs/chromosomes that you want to keep. !One name per line!
-Regions='/cfs/klemming/projects/supr/sllstore2017093/bees/amin/generode/additional/chr_list.txt'
+Regions='/path/to/the/files/chr_list.txt'
 
-OUTDIR='/cfs/klemming/projects/supr/sllstore2017093/bees/amin/generode/results/historical/mapping/Bombus_pascuorum-GCA_905332965.1-unmasked.concat.mito.concat.hs37d5'
+OUTDIR='/desited/directory/where/you/put/the/changed/BAM/files'
 
-for i in $(find /cfs/klemming/projects/supr/sllstore2017093/bees/amin/generode/results/historical/mapping/Bombus_pascuorum-GCA_905332965.1-unmasked.concat.mito.concat.hs37d5/AF*.sorted.bam); do
+for i in $(find /path/to/the/files/AF*.sorted.bam); do
        sample=$(basename $i | cut -f1 -d.)
 	#INFO=$(basename $i .bam | awk -F. '{OFS="."; $1=""; sub(/^\./, ""); print}')
 
