@@ -3,9 +3,9 @@ library(ggplot2)
 library(dplyr)
 
 # Read three CSV files
-df1 <- read.csv("F:/Bumblebee/Dardel/coverage_stats/AF_mito_vs_nuclear_coverage_modernhist.csv", stringsAsFactors = FALSE)
-df2 <- read.csv("F:/Bumblebee/Dardel/Meta_data_241210.csv", stringsAsFactors = FALSE)
-df3 <- read.csv("F:/Bumblebee/Dardel/FASTA/mito_minrl28_Mindepth3/n_percentage_minrl28_Mindepth3_removed2547to10003.csv", stringsAsFactors = FALSE)
+df1 <- read.csv("/path/to/files/AF_mito_vs_nuclear_coverage_modernhist.csv", stringsAsFactors = FALSE)
+df2 <- read.csv("/path/to/files/Meta_data_241210.csv", stringsAsFactors = FALSE)
+df3 <- read.csv("/path/to/files/n_percentage_minrl28_Mindepth3_removed2547to10003.csv", stringsAsFactors = FALSE)
 
 # Merge all three files by "LabID"
 merged_data <- df1 %>%
@@ -38,4 +38,4 @@ ggplot(merged_data, aes(x = depth_mito, y = N_Percentage)) +
   #xlim(0, 50)
 theme_gray()
 # Save the plot (optional)
-ggsave("F:/Bumblebee/Plotts_thesis/stats/N_to_Depth_mindepth3_zoom.png", width = 8, height = 6)
+ggsave("/path/to/files/N_to_Depth_mindepth3_zoom.png", width = 8, height = 6)
