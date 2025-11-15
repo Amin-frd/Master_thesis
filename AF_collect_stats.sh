@@ -10,7 +10,7 @@
 
 
 #This script collects the Lab ID, number of reads mapped only to bumblebee genome, number of unique reads after removing duplicates, number of the filtered reads, filtered depth, information about the read length and filtered depth. It starts with processing the sorted.bam files that only have the bumblebee genome. It is used to compare the stats of different libraries of a sample.
-#Michael Mitschke and Amin Farhadi
+#Amin Farhadi under Michael Mitschke's supervision
 #April 2025
 
 #provide the script with the path to the unmeged BAM files
@@ -25,21 +25,21 @@ ml samtools/1.20
 bam_files=$1
 
 #path to the folder containing the bam files
-bam_folder="/cfs/klemming/projects/supr/sllstore2017093/bees/amin/generode/results/historical/mapping/Bombus_pascuorum-GCA_905332965.1-unmasked.concat.mito.concat.hs37d5/length_filtered_AF_sorted_bams"
+bam_folder="/path/to/files/results/historical/mapping/Bombus_pascuorum-GCA_905332965.1-unmasked.concat.mito.concat.hs37d5/length_filtered_AF_sorted_bams"
 
 
 #provide the path to the bed file of the reference genome
-BED="/cfs/klemming/projects/supr/sllstore2017093/bees/references/Bombus_pascuorum-GCA_905332965.1-unmasked.concat.mito.concat.hs37d5.repma.bed"
+BED="/path/to/files/references/Bombus_pascuorum-GCA_905332965.1-unmasked.concat.mito.concat.hs37d5.repma.bed"
 
 #path to the scripts for removing duplicates
-path_rmdup="/cfs/klemming/projects/snic/sllstore2017093/bees/amin/generode/workflow/scripts"
+path_rmdup="/path/to/files/generode/workflow/scripts"
 
 #provide the path to the final csv file to collect the results
-OUT="/cfs/klemming/projects/supr/sllstore2017093/bees/amin/generode/stats/AF_sequencing_stats_test_minrl28.csv"
+OUT="/path/to/files/stats/AF_sequencing_stats_test_minrl28.csv"
 
-raw_reads="/cfs/klemming/projects/supr/sllstore2017093/bees/amin/generode/data/raw_reads_symlinks/historical/stats"
+raw_reads="/path/to/files/data/raw_reads_symlinks/historical/stats"
 
-trimming="/cfs/klemming/projects/supr/sllstore2017093/bees/amin/generode/data/raw_reads_symlinks/historical/stats"
+trimming="/path/to/files/data/raw_reads_symlinks/historical/stats"
 
 ID=$(basename $bam_files | cut -f1 -d"_")
 treatment=$(basename $bam_files | cut -f2 -d"_")
