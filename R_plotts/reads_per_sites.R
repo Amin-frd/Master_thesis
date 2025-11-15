@@ -6,10 +6,10 @@ library(plotly)
 library(htmlwidgets)
 
 # Define the folder containing FASTA files
-folder_path <- "F:/Bumblebee/Dardel/FASTA/mito_minrl28_mindepth3_final/The_unprocessed_fasta"
+folder_path <- "/path/to/files/The_unprocessed_fasta"
 
 #Define the output file
-output_folder <- "F:/Bumblebee/Plotts_thesis"
+output_folder <- "/path/to/files/Plotts"
 
 # Function to process all FASTA files and count covered reads per site
 process_all_fastas <- function(folder_path) {
