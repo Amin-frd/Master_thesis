@@ -3,23 +3,23 @@ module load bioinfo-tools
 module load samtools/1.20
 
 # Create a folder to store all the smtools depth output files
-  #mkdir -p cfs/klemming/projects/supr/sllstore2017093/bees/amin/generode/outputs/nucleus_depth
+  #mkdir -p /path/to/the/files/outputs/nucleus_depth
 #This script calculats the average depth of nucleus
 #January 24  2025
 #
 #
 #loop through *.merged.rmdup.merged.realn.rmdup2.bam files for historicl data an *.merged.rmdup.merged.realn.bam files for modern data
-#path to the historical files is (/cfs/klemming/projects/supr/sllstore2017093/bees/amin/generode/results/historical/mapping/Bombus_pascuorum-GCA_905332965.1-unmasked.concat.mito.concat.hs37d5/*.merged.rmdup.merged.realn.rmdup2.bam) and path to the modern files is (/cfs/klemming/projects/supr/sllstore2017093/bees/amin/generode/results/modern/mapping/Bombus_pascuorum-GCA_905332965.1-unmasked.concat.mito.concat.hs37d5/*.merged.rmdup.merged.realn.bam)
+#path to the historical files is (/path/to/the/files/*.merged.rmdup.merged.realn.rmdup2.bam) and path to the modern files is (/path/to/the/files/modern/*.merged.rmdup.merged.realn.bam)
 #the names of output files for the  historical data end with *.merged.rmdup.merged.realn.rmdup2.mitodepth.txt and that of the modern data end  with *.merged.rmdup.merged.realn.mitodepth.txt
 #
 #Define the output file
- outfile="/cfs/klemming/projects/supr/sllstore2017093/bees/amin/generode/outputs/nucleus_depth/nucleus_depth.csv"
+ outfile="/path/to/the/files/outputs/nucleus_depth/nucleus_depth.csv"
 
    # Write the header to the output file
 
 #echo "Lab_ID,Average_nucleus_depth" > "$outfile"
 
-for i in $(find /cfs/klemming/projects/supr/sllstore2017093/bees/amin/generode/results/modern/mapping/Bombus_pascuorum-GCA_905332965.1-unmasked.concat.mito.concat.hs37d5/*.merged.rmdup.merged.realn.bam); do
+for i in $(find /path/to/the/files/modern/*.merged.rmdup.merged.realn.bam); do
         sample=$(basename $i | cut -f1 -d.)
 
     	echo "Processing $sample..."
