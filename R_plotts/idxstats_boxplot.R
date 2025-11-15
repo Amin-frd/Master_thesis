@@ -5,7 +5,7 @@ library(tidyr)
 
 # Step 1: Read the CSV file
 # Replace "your_file.csv" with the actual filename
-df <- read.csv("F:/Bumblebee/Dardel/allidxstats.csv")
+df <- read.csv("/path/to/files/allidxstats.csv")
 
 # Step 2: Check your column names
 # Example expected column names (adjust these if yours differ):
@@ -43,7 +43,7 @@ ggplot(df_long, aes(x = Type, y = Percentage, fill = Type)) +
   theme_classic() +
   scale_fill_manual(values = c("common carder bee" = "#1f77b4", "Human" = "#d62728"))
 
-ggsave("F:/Bumblebee/Plotts_thesis/idxstats.png", width = 10, height = 6)
+ggsave("/path/to/files/idxstats.png", width = 10, height = 6)
 
 # Step 6: Paired t-test (one-sided)
 # H1: % reads mapped to species > % reads mapped to human
