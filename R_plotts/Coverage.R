@@ -4,8 +4,8 @@ library(ggbreak)
 library(dplyr)
 library(stringr)
 # Load the data from the CSV file
-data <- read.csv("F:/Bumblebee/Dardel/coverage_stats/AF_mito_vs_nuclear_coverage_modernhist.csv")
-metadata <- read.csv("F:/Bumblebee/Dardel/Meta_data_241210.csv")
+data <- read.csv("/path/to/files/coverage_stats/AF_mito_vs_nuclear_coverage_modernhist.csv")
+metadata <- read.csv("/path/to/files/Meta_data_241210.csv")
 
 merged_data <- merge(data, metadata)
 merged_data <- merged_data %>% 
@@ -44,4 +44,4 @@ ggplot(merged_data, aes(x = depth_mito, y = breadth_mito)) +
   theme_classic() +
   theme(legend.position = "none")
 # Save the plot (optional)
-ggsave("F:/Bumblebee/Plotts_thesis/depthvsbreadth_broke.png", width = 10, height = 6)
+ggsave("/path/to/files/depthvsbreadth_broke.png", width = 10, height = 6)
