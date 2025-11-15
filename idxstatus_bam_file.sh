@@ -11,10 +11,10 @@ module load samtools/1.20
 #the names of output files for the  historical data end with *.merged.rmdup.merged.realn.rmdup2.idxstats.txt and that of the modern data end  with *.merged.rmdup.merged.realn.idxstats.txt 
 #
 
-for i in $(ls /cfs/klemming/projects/supr/sllstore2017093/bees/amin/generode/results/modern/mapping/Bombus_pascuorum-GCA_905332965.1-unmasked.concat.mito.concat.hs37d5/*.merged.rmdup.merged.realn.bam); do    
+for i in $(ls /path/to/the/files/*.merged.rmdup.merged.realn.bam); do    
 	sample=$(basename $i | cut -f1 -d.)
      	
-	outfile="/cfs/klemming/projects/supr/sllstore2017093/bees/amin/generode/outputs/idxstats_alloutput/$sample.merged.rmdup.merged.realn.idxstats.txt"
+	outfile="/path/to/the/files/$sample.merged.rmdup.merged.realn.idxstats.txt"
     echo "Processing $sample..."
     samtools view -q 25 -h "$i" | samtools idxstats - > "$outfile"  # Save output to the folder
 done
