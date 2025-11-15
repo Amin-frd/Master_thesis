@@ -3,8 +3,8 @@ import csv
 from Bio import SeqIO
 
 # Input and output file names
-fasta_file = "/cfs/klemming/projects/supr/sllstore2017093/bees/amin/generode/outputs/mito_minrl28_Mindepth5/Bpascuorum_mito_minrl28_fasta2_mindepth5.mq25.bq30.removed2547to10003.fa"
-output_csv = "/cfs/klemming/projects/supr/sllstore2017093/bees/amin/generode/outputs/mito_minrl28_Mindepth5/n_percentage_minrl28_Mindepth5.csv"
+fasta_file = "/path/to/the/files/FASTA_file.fa"
+output_csv = "/path/to/the/files/n_percentage.csv"
 
 results = []
 
