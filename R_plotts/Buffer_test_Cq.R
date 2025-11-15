@@ -2,7 +2,7 @@ library(ggplot2)
 library(dplyr)
 
 #load the data from a csv file
-data <- read.csv("F:/Bumblebee/Dardel/ACAB_test/Buffer_test_Cq.csv")
+data <- read.csv("/path/to/files/Buffer_test_Cq.csv")
 
 #change treatment names
 cq <- data %>%
@@ -47,4 +47,4 @@ ggplot() +
   theme(legend.justification = c("right", "bottom")) +
   ylim(0, 20)
 
-ggsave("F:/Bumblebee/Plotts_thesis/Cq_comparisson_buffer_test.png", height = 6, width = 10)
+ggsave("/path/to/files/Cq_comparisson_buffer_test.png", height = 6, width = 10)
