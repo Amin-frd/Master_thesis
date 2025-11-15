@@ -14,7 +14,7 @@
 #
 
 
-for i in $(find /cfs/klemming/projects/supr/sllstore2017093/bees/amin/generode/outputs/Bee_chr/*); do
+for i in $(find /path/to/the/files); do
 	sample=$(basename $i | cut -f1 -d.)
 
 	echo "Processing $sample..."
