@@ -4,16 +4,16 @@ library(dplyr)
 library(stringr)
 
 # Read three CSV files
-#df1 <- read.csv("F:/Bumblebee/Dardel/mito_depth.csv", stringsAsFactors = FALSE)
-#df2 <- read.csv("F:/Bumblebee/Dardel/Meta_data_241210.csv", stringsAsFactors = FALSE)
-#df3 <- read.csv("F:/Bumblebee/Dardel/nucleus_depth.csv", stringsAsFactors = FALSE)
+#df1 <- read.csv("/path/to/files/mito_depth.csv", stringsAsFactors = FALSE)
+#df2 <- read.csv("/path/to/files/Meta_data_241210.csv", stringsAsFactors = FALSE)
+#df3 <- read.csv("/path/to/files/nucleus_depth.csv", stringsAsFactors = FALSE)
 
 # Merge all three files by "LabID"
 #merged_data <- df1 %>%
  # full_join(df2, by = "LabID") %>%
   #full_join(df3, by = "LabID")
-data <- read.csv("F:/Bumblebee/Dardel/coverage_stats/AF_mito_vs_nuclear_coverage_modernhist.csv")
-metadata <- read.csv("F:/Bumblebee/Dardel/Meta_data_241210.csv")
+data <- read.csv("/path/to/files/AF_mito_vs_nuclear_coverage_modernhist.csv")
+metadata <- read.csv("/path/to/files/Meta_data_241210.csv")
 merged_data = merge(data,metadata, by = "LabID")
 
 merged_data <- merged_data %>% 
@@ -64,5 +64,5 @@ ggplot(merged_data, aes(x = Sampling_Year , y = mito_nucleus_depth_ratio, color 
   #theme(legend.title = "Colors") +
   scale_fill_discrete(name = "Colors")
 # Save the plot (optional)
-ggsave("F:/Bumblebee/Plotts_thesis/mito_nucleus_hist_ratio.png", width = 10, height = 6)
+ggsave("/path/to/files/mito_nucleus_hist_ratio.png", width = 10, height = 6)
 
