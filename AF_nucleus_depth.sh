@@ -5,6 +5,7 @@ module load samtools/1.20
 # Create a folder to store all the smtools depth output files
   #mkdir -p /path/to/the/files/outputs/nucleus_depth
 #This script calculats the average depth of nucleus
+#Amin Farhadi
 #January 24  2025
 #
 #
