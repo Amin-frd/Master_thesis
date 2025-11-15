@@ -3,8 +3,8 @@ library(ggplot2)
 library(dplyr)
 library(stringr)
 # Read three CSV files
-#df1 <- read.csv("F:/Bumblebee/Dardel/coverage_stats/AF_mito_vs_nuclear_coverage_modernhist.csv", stringsAsFactors = FALSE)
-#df2 <- read.csv("F:/Bumblebee/Dardel/Meta_data_241210.csv", stringsAsFactors = FALSE)
+#df1 <- read.csv("/path/to/files/AF_mito_vs_nuclear_coverage_modernhist.csv", stringsAsFactors = FALSE)
+#df2 <- read.csv("/path/to/files/Meta_data_241210.csv", stringsAsFactors = FALSE)
 
 
 # Merge all three files by "LabID"
@@ -29,8 +29,8 @@ library(stringr)
 #pred_dep <- as.data.frame(predict(lmdep, interval = "confidence"))
 #pred_dep$Sampling_Year <- merged_data$Sampling_Year
 
-df1 <-read.csv("F:/Bumblebee/Dardel/coverage_stats/AF_mito_vs_nuclear_coverage_modernhist.csv", sep = ",")
-df2 <- read.csv("F:/Bumblebee/Dardel/Meta_data_241210.csv", sep = ",")
+df1 <-read.csv("/path/to/files/AF_mito_vs_nuclear_coverage_modernhist.csv", sep = ",")
+df2 <- read.csv("/path/to/files/Meta_data_241210.csv", sep = ",")
 
 merged_data=merge(df1,df2, by="LabID")
 
@@ -85,4 +85,4 @@ pvalmd <- summary(lmmd)$coefficients[2, 4]
   ylim(0,300) +
    theme(legend.position = "none")
 # Save the plot (optional)
-ggsave("F:/Bumblebee/Plotts_thesis/Depth_year_hist.png", width = 10, height = 6)
+ggsave("/path/to/files/Depth_year_hist.png", width = 10, height = 6)
